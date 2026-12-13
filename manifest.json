@@ -1,0 +1,16 @@
+{
+  "name": "PITCH LAB",
+  "short_name": "PITCH LAB",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#101821",
+  "theme_color": "#101821",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
